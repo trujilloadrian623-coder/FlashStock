@@ -1,0 +1,11 @@
+P001;Laptop EPN Pro;3;999.0;Laptops;0.0
+P002;Mouse Gaming RGB;5;25.0;Perifericos;0.0
+P003;Teclado Mecánico;7;85.0;Perifericos;0.0
+P004;Monitor Gamer 24 pulgadas;4;240.0;Perifericos;0.0
+P005;Auriculares Bluetooth;6;70.0;Perifericos;0.0
+P006;Smartwatch;8;150.0;Wearables;0.0
+P007;Disco SSD;10;120.0;Componentes;0.0
+P008;Memoria RAM 16GB;9;95.0;Componentes;0.0
+P009;Webcam HD;5;55.0;Perifericos;0.0
+P010;Laptop Gamer RTX;2;1800.0;Laptops;0.0
+P011;Pulsera inteligente;50;8.0;Wearables;0.0

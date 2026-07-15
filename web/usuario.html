@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>FlashStock - Usuario</title>
+    <link rel="stylesheet" href="/usuario.css">
+</head>
+<body>
+<div class="barra-superior">
+
+    <button class="cerrar-sesion"
+            onclick="cerrarSesion()">
+
+        Cerrar sesión
+
+    </button>
+
+</div>
+<header>
+    <h1>⚡ FLASH<span>STOCK</span></h1>
+    <nav>
+        <button onclick="cargarInventario()">Productos</button>
+        <button onclick="mostrarCarritoVista()">Carrito</button>
+        <button onclick="window.location.href='/'">Salir</button>
+    </nav>
+</header>
+
+<main>
+
+    <section class="bienvenida">
+        <div>
+            <h2>Bienvenido, Usuario</h2>
+            <p>Selecciona productos y agrégalos al carrito de compras.</p>
+        </div>
+
+        <div class="estado">
+            <h3>Estado del evento</h3>
+            <p>Compra habilitada si el administrador abre el evento</p>
+        </div>
+    </section>
+
+    <section id="vistaProductos">
+        <h2 class="titulo-seccion">🛒 Productos Disponibles</h2>
+        <div class="filtro-box">
+            <label>Filtrar por tipo:</label>
+
+            <select id="filtroCategoria" onchange="filtrarProductos()">
+                <option value="Todos">Todos</option>
+                <option value="Laptops">Laptops</option>
+                <option value="Perifericos">Periféricos</option>
+                <option value="Componentes">Componentes</option>
+                <option value="Wearables">Wearables</option>
+            </select>
+        </div>
+        <div id="listaProductos" class="grid-productos">
+            Cargando productos...
+        </div>
+    </section>
+
+    <section id="vistaCarrito" class="oculto">
+        <h2 class="titulo-seccion">🛍 Carrito de Compras</h2>
+
+        <div id="carrito" class="carrito-contenedor">
+            Carrito vacío.
+        </div>
+
+        <div class="total-box">
+            Total a pagar: <span id="totalCarrito">$0</span>
+        </div>
+
+        <button class="btn-comprar-final" onclick="comprarCarrito()">
+            Comprar Carrito
+        </button>
+
+        <button class="btn-volver" onclick="mostrarProductosVista()">
+            Volver a productos
+        </button>
+
+        <h2 class="titulo-seccion">Resultado</h2>
+        <div id="resultadoCompra" class="resultado">
+            Esperando compra...
+        </div>
+    </section>
+
+</main>
+
+<script src="/usuario.js"></script>
+</body>
+</html>

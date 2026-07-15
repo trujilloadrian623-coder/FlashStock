@@ -1,0 +1,1009 @@
+========== REPORTE FINAL ==========
+Total solicitudes: 1000
+Aceptadas (exitosas): 109
+Rechazadas (sin stock): 891
+Tiempo total ejecución (ms): 90
+Memoria utilizada (bytes): 3243472
+Memoria utilizada (KB): 3167
+
+--- Detalle de transacciones (orden cronológico) ---
+Usr:46 | Prod:P005 | Time:1783994517373 | Estado:Exitosa
+Usr:244 | Prod:P006 | Time:1783994517373 | Estado:Exitosa
+Usr:970 | Prod:P005 | Time:1783994517373 | Estado:Exitosa
+Usr:96 | Prod:P011 | Time:1783994517373 | Estado:Exitosa
+Usr:920 | Prod:P003 | Time:1783994517373 | Estado:Exitosa
+Usr:554 | Prod:P009 | Time:1783994517373 | Estado:Exitosa
+Usr:112 | Prod:P002 | Time:1783994517373 | Estado:Exitosa
+Usr:369 | Prod:P010 | Time:1783994517373 | Estado:Exitosa
+Usr:561 | Prod:P006 | Time:1783994517373 | Estado:Exitosa
+Usr:752 | Prod:P004 | Time:1783994517373 | Estado:Exitosa
+Usr:221 | Prod:P006 | Time:1783994517373 | Estado:Exitosa
+Usr:805 | Prod:P008 | Time:1783994517373 | Estado:Exitosa
+Usr:959 | Prod:P008 | Time:1783994517373 | Estado:Exitosa
+Usr:898 | Prod:P011 | Time:1783994517373 | Estado:Exitosa
+Usr:962 | Prod:P008 | Time:1783994517374 | Estado:Exitosa
+Usr:106 | Prod:P008 | Time:1783994517374 | Estado:Exitosa
+Usr:756 | Prod:P009 | Time:1783994517374 | Estado:Rechazada por falta de stock
+Usr:194 | Prod:P011 | Time:1783994517374 | Estado:Exitosa
+Usr:555 | Prod:P011 | Time:1783994517374 | Estado:Exitosa
+Usr:328 | Prod:P007 | Time:1783994517374 | Estado:Rechazada por falta de stock
+Usr:277 | Prod:P009 | Time:1783994517374 | Estado:Rechazada por falta de stock
+Usr:536 | Prod:P011 | Time:1783994517375 | Estado:Exitosa
+Usr:456 | Prod:P001 | Time:1783994517375 | Estado:Rechazada por falta de stock
+Usr:486 | Prod:P004 | Time:1783994517375 | Estado:Rechazada por falta de stock
+Usr:961 | Prod:P009 | Time:1783994517375 | Estado:Rechazada por falta de stock
+Usr:384 | Prod:P008 | Time:1783994517375 | Estado:Rechazada por falta de stock
+Usr:533 | Prod:P010 | Time:1783994517375 | Estado:Rechazada por falta de stock
+Usr:566 | Prod:P010 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:783 | Prod:P007 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:140 | Prod:P006 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:803 | Prod:P007 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:932 | Prod:P005 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:172 | Prod:P010 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:283 | Prod:P011 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:111 | Prod:P006 | Time:1783994517376 | Estado:Rechazada por falta de stock
+Usr:791 | Prod:P005 | Time:1783994517387 | Estado:Rechazada por falta de stock
+Usr:47 | Prod:P002 | Time:1783994517388 | Estado:Rechazada por falta de stock
+Usr:271 | Prod:P008 | Time:1783994517388 | Estado:Rechazada por falta de stock
+Usr:18 | Prod:P009 | Time:1783994517388 | Estado:Rechazada por falta de stock
+Usr:959 | Prod:P001 | Time:1783994517388 | Estado:Rechazada por falta de stock
+Usr:603 | Prod:P006 | Time:1783994517404 | Estado:Exitosa
+Usr:909 | Prod:P011 | Time:1783994517404 | Estado:Exitosa
+Usr:479 | Prod:P006 | Time:1783994517404 | Estado:Exitosa
+Usr:899 | Prod:P009 | Time:1783994517404 | Estado:Exitosa
+Usr:678 | Prod:P007 | Time:1783994517404 | Estado:Exitosa
+Usr:288 | Prod:P007 | Time:1783994517404 | Estado:Exitosa
+Usr:101 | Prod:P001 | Time:1783994517404 | Estado:Exitosa
+Usr:530 | Prod:P011 | Time:1783994517404 | Estado:Exitosa
+Usr:821 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:834 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:161 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:392 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:877 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:161 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:673 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:311 | Prod:P001 | Time:1783994517405 | Estado:Exitosa
+Usr:777 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:476 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:449 | Prod:P006 | Time:1783994517405 | Estado:Exitosa
+Usr:422 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:809 | Prod:P006 | Time:1783994517405 | Estado:Exitosa
+Usr:753 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:318 | Prod:P003 | Time:1783994517405 | Estado:Exitosa
+Usr:307 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:563 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:255 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:411 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:757 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:640 | Prod:P003 | Time:1783994517405 | Estado:Exitosa
+Usr:88 | Prod:P002 | Time:1783994517405 | Estado:Exitosa
+Usr:616 | Prod:P005 | Time:1783994517405 | Estado:Exitosa
+Usr:555 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:513 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:746 | Prod:P005 | Time:1783994517405 | Estado:Exitosa
+Usr:148 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:623 | Prod:P003 | Time:1783994517405 | Estado:Exitosa
+Usr:713 | Prod:P005 | Time:1783994517405 | Estado:Exitosa
+Usr:285 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:693 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:925 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:246 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:441 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:621 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:340 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:647 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:611 | Prod:P003 | Time:1783994517405 | Estado:Exitosa
+Usr:585 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:731 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:434 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:534 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:477 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:200 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:704 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:532 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:585 | Prod:P008 | Time:1783994517405 | Estado:Exitosa
+Usr:145 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:246 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:519 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:275 | Prod:P003 | Time:1783994517405 | Estado:Exitosa
+Usr:227 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:7 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:928 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:888 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:944 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:894 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:643 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:801 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:576 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:5 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:596 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:424 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:742 | Prod:P008 | Time:1783994517405 | Estado:Exitosa
+Usr:365 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:583 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:861 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:721 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:533 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:93 | Prod:P008 | Time:1783994517405 | Estado:Exitosa
+Usr:546 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:251 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:451 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:438 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:286 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:519 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:975 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:431 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:850 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:149 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:204 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:472 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:309 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:720 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:950 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:192 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:730 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:472 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:816 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:458 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:797 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:99 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:264 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:673 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:710 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:672 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:895 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:25 | Prod:P008 | Time:1783994517405 | Estado:Exitosa
+Usr:138 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:588 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:205 | Prod:P008 | Time:1783994517405 | Estado:Exitosa
+Usr:78 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:983 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:588 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:694 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:890 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:818 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:854 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:634 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:921 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:417 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:839 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:601 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:106 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:573 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:493 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:600 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:529 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:389 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:749 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:802 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:191 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:33 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:735 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:394 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:29 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:766 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:714 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:278 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:674 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:978 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:846 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:709 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:856 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:565 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:343 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:137 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:811 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:420 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:966 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:401 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:569 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:710 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:8 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:986 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:402 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:988 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:504 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:628 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:936 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:276 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:471 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:152 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:648 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:942 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:916 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:521 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:729 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:421 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:331 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:204 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:934 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:327 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:827 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:702 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:198 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:406 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:369 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:377 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:916 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:892 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:273 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:105 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:349 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:739 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:421 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:36 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:91 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:48 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:791 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:897 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:573 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:814 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:385 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:873 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:874 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:201 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:245 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:977 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:839 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:78 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:819 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:613 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:123 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:19 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:404 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:86 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:730 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:489 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:306 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:997 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:247 | Prod:P009 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:266 | Prod:P001 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:563 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:5 | Prod:P004 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:855 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:643 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:567 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:556 | Prod:P003 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:732 | Prod:P006 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:539 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:37 | Prod:P002 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:169 | Prod:P005 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:446 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:558 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:616 | Prod:P008 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:560 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:930 | Prod:P007 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:373 | Prod:P004 | Time:1783994517405 | Estado:Exitosa
+Usr:511 | Prod:P010 | Time:1783994517405 | Estado:Rechazada por falta de stock
+Usr:975 | Prod:P002 | Time:1783994517405 | Estado:Exitosa
+Usr:38 | Prod:P004 | Time:1783994517405 | Estado:Exitosa
+Usr:326 | Prod:P003 | Time:1783994517405 | Estado:Exitosa
+Usr:142 | Prod:P002 | Time:1783994517405 | Estado:Exitosa
+Usr:852 | Prod:P006 | Time:1783994517405 | Estado:Exitosa
+Usr:146 | Prod:P009 | Time:1783994517405 | Estado:Exitosa
+Usr:346 | Prod:P004 | Time:1783994517405 | Estado:Exitosa
+Usr:216 | Prod:P009 | Time:1783994517405 | Estado:Exitosa
+Usr:696 | Prod:P001 | Time:1783994517405 | Estado:Exitosa
+Usr:849 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:989 | Prod:P005 | Time:1783994517405 | Estado:Exitosa
+Usr:317 | Prod:P007 | Time:1783994517405 | Estado:Exitosa
+Usr:780 | Prod:P009 | Time:1783994517405 | Estado:Exitosa
+Usr:460 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:387 | Prod:P011 | Time:1783994517405 | Estado:Exitosa
+Usr:549 | Prod:P010 | Time:1783994517405 | Estado:Exitosa
+Usr:872 | Prod:P002 | Time:1783994517405 | Estado:Exitosa
+Usr:462 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:545 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:673 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:558 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:819 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:465 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:328 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:559 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:561 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:958 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:329 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:359 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:737 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:161 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:898 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:855 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:992 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:701 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:790 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:297 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:901 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:969 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:356 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:366 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:1000 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:712 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:796 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:505 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:905 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:967 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:520 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:513 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:20 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:962 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:894 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:275 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:592 | Prod:P004 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:387 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:667 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:58 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:107 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:35 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:879 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:144 | Prod:P004 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:263 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:575 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:7 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:25 | Prod:P004 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:408 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:427 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:46 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:742 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:316 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:802 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:799 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:322 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:441 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:341 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:163 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:120 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:833 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:877 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:617 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:36 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:568 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:828 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:882 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:269 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:756 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:496 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:776 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:505 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:788 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:93 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:562 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:702 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:314 | Prod:P004 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:709 | Prod:P004 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:435 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:814 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:674 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:919 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:264 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:813 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:237 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:801 | Prod:P004 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:6 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:991 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:491 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:700 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:997 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:552 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:477 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:268 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:640 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:955 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:228 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:194 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:369 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:501 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:221 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:479 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:955 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:500 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:917 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:843 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:590 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:339 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:704 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:197 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:596 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:239 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:521 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:912 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:467 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:535 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:871 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:372 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:358 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:900 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:465 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:635 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:993 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:518 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:554 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:414 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:620 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:916 | Prod:P011 | Time:1783994517406 | Estado:Exitosa
+Usr:701 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:833 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:302 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:802 | Prod:P005 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:148 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:1 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:590 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:441 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:191 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:162 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:460 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:402 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:306 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:554 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:609 | Prod:P011 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:1 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:297 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:43 | Prod:P009 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:1 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:386 | Prod:P010 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:387 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:706 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:92 | Prod:P003 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:807 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:247 | Prod:P002 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:635 | Prod:P006 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:645 | Prod:P001 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:898 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:869 | Prod:P008 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:922 | Prod:P007 | Time:1783994517406 | Estado:Rechazada por falta de stock
+Usr:45 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:671 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:586 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:333 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:790 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:405 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:571 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:858 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:15 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:52 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:66 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:656 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:800 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:741 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:666 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:369 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:119 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:698 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:312 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:185 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:833 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:177 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:612 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:70 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:567 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:8 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:69 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:366 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:571 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:655 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:224 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:299 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:319 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:224 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:298 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:914 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:796 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:298 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:232 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:854 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:152 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:681 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:254 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:497 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:574 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:87 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:172 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:452 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:874 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:566 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:338 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:66 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:82 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:427 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:629 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:549 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:740 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:160 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:215 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:23 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:903 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:50 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:802 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:472 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:11 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:624 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:957 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:14 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:345 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:327 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:645 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:367 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:651 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:389 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:581 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:491 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:49 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:596 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:598 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:459 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:342 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:64 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:919 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:594 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:167 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:919 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:805 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:703 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:485 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:959 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:411 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:177 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:801 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:284 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:520 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:811 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:744 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:843 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:77 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:267 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:71 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:338 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:57 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:412 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:927 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:223 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:951 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:669 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:293 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:226 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:763 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:847 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:638 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:651 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:993 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:326 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:651 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:410 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:22 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:85 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:442 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:221 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:304 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:867 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:611 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:344 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:864 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:884 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:318 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:853 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:648 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:924 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:992 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:468 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:22 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:220 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:181 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:964 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:311 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:84 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:247 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:815 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:892 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:606 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:461 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:882 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:447 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:585 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:700 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:337 | Prod:P001 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:46 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:979 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:306 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:303 | Prod:P002 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:975 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:621 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:53 | Prod:P007 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:167 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:695 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:755 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:85 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:508 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:746 | Prod:P009 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:593 | Prod:P005 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:894 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:729 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:98 | Prod:P010 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:287 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:146 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:449 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:415 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:868 | Prod:P011 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:699 | Prod:P003 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:37 | Prod:P006 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:821 | Prod:P004 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:18 | Prod:P008 | Time:1783994517407 | Estado:Rechazada por falta de stock
+Usr:984 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:145 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:588 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:591 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:949 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:422 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:233 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:241 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:661 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:602 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:876 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:459 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:63 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:861 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:734 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:169 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:933 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:100 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:761 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:225 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:922 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:998 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:883 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:759 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:788 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:257 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:927 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:553 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:467 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:137 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:204 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:907 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:808 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:338 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:319 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:568 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:942 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:728 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:942 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:150 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:892 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:213 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:236 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:375 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:3 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:537 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:156 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:695 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:582 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:93 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:375 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:363 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:831 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:162 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:117 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:168 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:298 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:260 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:658 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:523 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:446 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:413 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:790 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:491 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:425 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:259 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:395 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:879 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:488 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:527 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:845 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:404 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:886 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:970 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:826 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:273 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:648 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:482 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:235 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:86 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:349 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:908 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:132 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:39 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:379 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:681 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:52 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:516 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:417 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:987 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:791 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:739 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:835 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:316 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:704 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:904 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:272 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:725 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:205 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:827 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:350 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:300 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:758 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:73 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:307 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:149 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:693 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:120 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:216 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:32 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:704 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:166 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:839 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:15 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:600 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:549 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:755 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:925 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:194 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:322 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:714 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:127 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:38 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:777 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:910 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:186 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:924 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:154 | Prod:P004 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:871 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:456 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:384 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:575 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:970 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:716 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:263 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:323 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:973 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:224 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:207 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:483 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:792 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:926 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:402 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:768 | Prod:P009 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:252 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:788 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:291 | Prod:P005 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:531 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:175 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:629 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:374 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:767 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:766 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:575 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:188 | Prod:P008 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:899 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:106 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:71 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:68 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:570 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:1 | Prod:P002 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:661 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:934 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:211 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:958 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:139 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:658 | Prod:P001 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:549 | Prod:P006 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:508 | Prod:P007 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:761 | Prod:P010 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:74 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:55 | Prod:P011 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:413 | Prod:P003 | Time:1783994517408 | Estado:Rechazada por falta de stock
+Usr:442 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:711 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:883 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:135 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:275 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:477 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:269 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:45 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:188 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:821 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:845 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:543 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:721 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:897 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:225 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:990 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:642 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:135 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:407 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:500 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:614 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:844 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:635 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:885 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:984 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:581 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:638 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:655 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:261 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:377 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:575 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:745 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:251 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:391 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:392 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:728 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:222 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:155 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:729 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:503 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:963 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:451 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:246 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:748 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:141 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:935 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:508 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:347 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:960 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:956 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:16 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:838 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:407 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:591 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:575 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:710 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:204 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:990 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:586 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:777 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:947 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:643 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:137 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:876 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:116 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:217 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:961 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:777 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:800 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:759 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:592 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:384 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:409 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:346 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:509 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:182 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:36 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:180 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:618 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:618 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:815 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:369 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:700 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:573 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:765 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:246 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:959 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:335 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:511 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:27 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:284 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:855 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:906 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:543 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:828 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:121 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:965 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:16 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:867 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:118 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:233 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:498 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:208 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:714 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:841 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:964 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:81 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:319 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:865 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:889 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:193 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:356 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:257 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:594 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:964 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:305 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:761 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:782 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:175 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:746 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:340 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:243 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:562 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:874 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:983 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:564 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:975 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:55 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:256 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:132 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:381 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:659 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:492 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:806 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:367 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:426 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:354 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:389 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:207 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:323 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:594 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:789 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:354 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:179 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:4 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:45 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:314 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:98 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:460 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:185 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:523 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:144 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:503 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:32 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:26 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:976 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:690 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:233 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:362 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:736 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:636 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:842 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:466 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:794 | Prod:P005 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:44 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:362 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:613 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:26 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:519 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:145 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:668 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:537 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:989 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:788 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:229 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:389 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:976 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:868 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:325 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:224 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:99 | Prod:P011 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:907 | Prod:P001 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:150 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:971 | Prod:P009 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:639 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:503 | Prod:P002 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:895 | Prod:P004 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:76 | Prod:P007 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:940 | Prod:P010 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:731 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:150 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:848 | Prod:P003 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:531 | Prod:P006 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:688 | Prod:P008 | Time:1783994517409 | Estado:Rechazada por falta de stock
+Usr:360 | Prod:P009 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:637 | Prod:P003 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:496 | Prod:P003 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:109 | Prod:P003 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:125 | Prod:P010 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:579 | Prod:P006 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:616 | Prod:P006 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:161 | Prod:P010 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:893 | Prod:P001 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:730 | Prod:P004 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:927 | Prod:P011 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:662 | Prod:P005 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:402 | Prod:P003 | Time:1783994517410 | Estado:Rechazada por falta de stock
+Usr:90 | Prod:P009 | Time:1783994517410 | Estado:Rechazada por falta de stock

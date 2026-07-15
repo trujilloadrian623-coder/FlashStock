@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>FlashStock</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="barra-superior">
+
+    <button class="cerrar-sesion"
+            onclick="cerrarSesion()">
+
+        Cerrar sesión
+
+    </button>
+
+</div>
+<!-- ================== PANTALLA PRINCIPAL ================== -->
+
+<div id="pantalla-inicio" class="home-bg">
+
+    <div class="estado-flotante">
+        <h3>Estado del evento</h3>
+        <p id="estadoEvento">CERRADO</p>
+    </div>
+
+    <div class="titulo">
+        <h1>FLASHSTOCK</h1>
+        <p>CONTROL ALGORÍTMICO PARA VENTAS FLASH</p>
+    </div>
+
+    <div class="cards-home">
+
+        <button class="card-home" onclick="abrirEvento()">
+            <span>01</span>
+            <h2>ABRIR EVENTO</h2>
+            <p>Iniciar nueva venta flash</p>
+        </button>
+
+        <button class="card-home"
+                onclick="mostrarPantalla('simulacion')">
+            <span>02</span>
+            <h2>SIMULAR CARGA</h2>
+            <p>Generar solicitudes de compra</p>
+        </button>
+
+        <button class="card-home"
+                onclick="mostrarPantalla('reporte')">
+            <span>03</span>
+            <h2>VER REPORTE</h2>
+            <p>Resultados y métricas</p>
+        </button>
+
+        <button class="card-home"
+                onclick="mostrarPantalla('inventario'); verInventario();">
+            <span>04</span>
+            <h2>INVENTARIO</h2>
+            <p>Consultar stock disponible</p>
+        </button>
+
+        <!-- NUEVO -->
+        <button class="card-home"
+                onclick="mostrarPantalla('comprasUsuarios'); verComprasUsuarios();">
+            <span>05</span>
+            <h2>COMPRAS USUARIOS</h2>
+            <p>Ver compras realizadas</p>
+        </button>
+
+    </div>
+
+    <div class="estado-panel">
+
+        <div>
+            <h3>Estado del evento</h3>
+            <p id="estadoEvento2">CERRADO</p>
+        </div>
+
+        <div>
+            <h3>Sistema</h3>
+            <p class="verde">Operativo</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================== SIMULACIÓN ================== -->
+
+<section id="pantalla-simulacion" class="pantalla oculto">
+
+    <button class="volver" onclick="mostrarPantalla('inicio')">
+        ← Volver
+    </button>
+
+    <div class="panel-claro">
+
+        <h1>⚡ Simulación de Carga</h1>
+
+        <p>
+            Ingrese el número de solicitudes que desea generar
+            para la venta flash.
+        </p>
+
+        <label>Número de solicitudes:</label>
+
+        <input id="numeroSolicitudes"
+               type="number"
+               value="100"
+               min="1">
+
+        <button class="boton-neon"
+                onclick="ejecutarSimulacion()">
+
+            INICIAR SIMULACIÓN
+
+        </button>
+
+        <pre id="resultadoSimulacion">
+Esperando simulación...
+        </pre>
+
+    </div>
+
+</section>
+
+<!-- ================== INVENTARIO ================== -->
+
+<section id="pantalla-inventario" class="pantalla oculto">
+
+    <button class="volver"
+            onclick="mostrarPantalla('inicio')">
+
+        ← Volver
+
+    </button>
+
+    <div class="panel-claro">
+
+        <h1>📦 Inventario Actual</h1>
+
+        <p>
+            Productos disponibles dentro del evento FlashStock.
+        </p>
+
+        <div id="contenidoInventario"
+             class="inventario-grid">
+
+            Cargando inventario...
+
+        </div>
+
+        <button class="boton-neon"
+                onclick="verInventario()">
+
+            ACTUALIZAR INVENTARIO
+
+        </button>
+        <hr>
+
+        <h2>Agregar nuevo producto</h2>
+
+        <input id="nuevoId" type="text" placeholder="ID del producto. Ej: P011">
+        <input id="nuevoNombre" type="text" placeholder="Nombre del producto">
+        <input id="nuevoStock" type="number" placeholder="Stock inicial">
+        <input id="nuevoPrecio" type="number" placeholder="Precio">
+
+        <select id="nuevaCategoria">
+            <option value="Laptops">Laptops</option>
+            <option value="Perifericos">Periféricos</option>
+            <option value="Componentes">Componentes</option>
+            <option value="Wearables">Wearables</option>
+            <option value="Otros">Otros</option>
+        </select>
+
+        <button class="boton-neon" onclick="agregarProductoAdmin()">
+            AGREGAR PRODUCTO
+        </button>
+        <hr>
+
+        <h2>Aplicar descuento</h2>
+
+        <input id="descuentoId" type="text" placeholder="ID del producto. Ej: P001">
+        <input id="descuentoValor" type="number" step="0.01" placeholder="Descuento %. Ej: 15">
+
+        <button class="boton-neon" onclick="aplicarDescuentoAdmin()">
+            APLICAR DESCUENTO
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================== REPORTE ================== -->
+
+<section id="pantalla-reporte" class="pantalla oculto">
+
+    <button class="volver"
+            onclick="mostrarPantalla('inicio')">
+
+        ← Volver
+
+    </button>
+
+    <div class="panel-claro">
+
+        <h1>📊 Reporte FlashStock</h1>
+
+        <p>
+            Resumen del último proceso de simulación.
+        </p>
+
+        <div class="metricas">
+
+            <div class="metrica">
+                <span>Total</span>
+                <strong id="mTotal">0</strong>
+            </div>
+
+            <div class="metrica exito">
+                <span>Aceptadas</span>
+                <strong id="mAceptadas">0</strong>
+            </div>
+
+            <div class="metrica error">
+                <span>Rechazadas</span>
+                <strong id="mRechazadas">0</strong>
+            </div>
+
+            <div class="metrica">
+                <span>Tiempo</span>
+                <strong id="mTiempo">0 ms</strong>
+            </div>
+
+            <div class="metrica">
+                <span>Memoria</span>
+                <strong id="mMemoria">0 KB</strong>
+            </div>
+
+        </div>
+
+        <div id="estadoSobreventa"
+             class="sin-sobreventa">
+
+            ✅ Sin sobreventa detectada
+
+        </div>
+
+        <button class="boton-neon"
+                onclick="mostrarDetalleReporte()">
+
+            VER DETALLE COMPLETO
+
+        </button>
+
+        <pre id="contenidoReporte"
+             class="oculto">
+
+No existe reporte todavía.
+
+        </pre>
+
+    </div>
+
+</section>
+
+<!-- ================== COMPRAS DE USUARIOS ================== -->
+
+<section id="pantalla-comprasUsuarios"
+         class="pantalla oculto">
+
+    <button class="volver"
+            onclick="mostrarPantalla('inicio')">
+
+        ← Volver
+
+    </button>
+
+    <div class="panel-claro">
+
+        <h1>🛒 Compras de Usuarios</h1>
+
+        <p>
+            Compras realizadas desde la ventana del usuario.
+        </p>
+
+        <div id="tablaComprasUsuarios">
+
+            No existen compras registradas.
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
